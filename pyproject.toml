@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "md2html"
+version = "1.0.0"
+description = "Convert Markdown to a standalone HTML document — headings, lists, tables, code fences and inline formatting, stdlib only."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ujjwal Bhatia" }]
+
+[project.scripts]
+md2html = "md2html:main"
+
+[tool.setuptools.packages.find]
+include = ["md2html*"]
